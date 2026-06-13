@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        
+        img{
+            position:absolute;
+            top:50%;
+            left:50%;
+            transform:translate(-50%,-50%);
+       width:100px;
+       height:100px;
+        }
+        #div1{
+            border:1px solid black;
+            background-color:lightblue;
+            padding:10px;
+            height:100px;
+        }
+         #div2{
+            border:1px solid black;
+            background-color:magenta;
+            padding:10px;
+            height:80px;
+            position:relative;
+        }
+         #div3{
+            border:1px solid black;
+            background-color:lime;
+            padding:10px;
+            height:50px;
+        }
+#flower1{
+    position:absoulte;
+    top:40px;
+    left:70px;
+    width:100px;
+    height:100px;
+    z-index:1;
+
+}
+#flower2{
+    position:absoulte;
+    top:40px;
+    left:120px;
+    width:100px;
+    height:100px;
+    z-index:1;
+
+}
+    </style>
+</head>
+<body>
+    
+    <div id="div1">
+        <div id="div2">
+            
+                <!-- <img src="https://cdn.pixabay.com/photo/2024/04/19/21/29/daisy-8707300_1280.jpg" -->
+                <img id="flower"src="flower.jpg"alt="flower"/>
+                <img id="flower2"src="flower.jpg"alt="flower2"/>
+            <div id="div3">
+     
+            </div>
+        </div>
+    </div>
+  
+</body>
+</html>

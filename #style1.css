@@ -1,0 +1,18 @@
+a:link{
+    color:lawngreen;
+}
+a:visited{
+    color:rgb(201, 18, 18);
+}
+a:hover{
+    color:indigo;
+}
+a:active{
+    color:blueviolet;
+}
+button:hover{
+    background-color:indigo;
+}
+li:nth-child(4){
+    background-color: magenta;
+}
